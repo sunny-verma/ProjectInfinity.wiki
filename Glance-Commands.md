@@ -1,14 +1,6 @@
+`something  
 glance image-create --name VSD-0.0.0_2700  --container-format bare --disk-format qcow2 --file VSD-0.0.0_2700.qcow2 --min-disk 100
-
-
-
-
-
 glance image-create --name alpine-tiny --container-format bare --disk-format qcow2 --file alpine-tiny.qcow2
-
-
-
-
 glance image-create --name centos68-cfn --container-format bare --disk-format qcow2 --file centos68-cfn.qcow2
 glance image-create --name centos-7-1532369005 --container-format bare --disk-format qcow2 --file centos-7-1532369005.qcow2
 glance image-create --name centos74-cfn --container-format bare --disk-format qcow2 --file centos74-cfn.qcow2
@@ -28,8 +20,7 @@ glance image-create --name ubuntu-bionic-1532364820 --container-format bare --di
 glance image-create --name ubuntu-bionic-1532523228 --container-format bare --disk-format qcow2 --file ubuntu-bionic-1532523228.qcow2
 glance image-create --name ubuntu-xenial-1532513633 --container-format bare --disk-format qcow2 --file ubuntu-xenial-1532513633.qcow2
 glance image-create --name vsc-base-autoconf --container-format bare --disk-format qcow2 --file vsc-base-autoconf.qcow2
-
-
 glance image-create --name VSD-0.0.0_2700  --container-format bare --disk-format qcow2 --file VSD-0.0.0_2700.qcow2 --min-disk 100
 glance image-create --name VSD-5.2.3_131  --container-format bare --disk-format qcow2 --file VSD-5.2.3_131.qcow2 --min-disk 100
-glance image-create --name VSD-5.3.1_10  --container-format bare --disk-format qcow2 --file VSD-5.3.1_10.qcow2 --min-disk 100
+glance image-create --name VSD-5.3.1_10  --container-format bare --disk-format qcow2 --file VSD-5.3.1_10.qcow2 --min-disk 100 
+`
